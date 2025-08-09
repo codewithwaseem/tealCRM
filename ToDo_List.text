@@ -1,0 +1,33 @@
+Todo List 
+    -DONE Create virtual environment 
+    -DONE Install Django and create project 
+    -Base pages / tamplates 
+        -DONE Create app for pages 
+        -DONE Create base template
+        -DONE Create front page
+        -DONE Create about page
+    -Authentication 
+        -DONE Create database model for userprofile
+        -DONE Make it possible to sign up
+        -DONE Make it possible to log in
+        -Make it possible to log out
+    -DONE Simple dashboadrd 
+    -Create new leads 
+        -DONE New django app
+        -DONE Database model
+        -DONE Views/forms for leads 
+        -DONE List out leads 
+        -DONE View detail page of leads
+    -DONE Change and delete leads
+    -Convert leads to client
+    -DONE Show a list of client
+    -DONE Show detailed page of client
+    -DONE Add Client
+    -DONE Change and delete client
+    -Implement solutions for teams 
+        -DONE Create new team app
+        -DONE Model for team   
+        -DONE When you create a lead make sure team is set
+        -DONE When create a client make sure team is set
+    -Implement payment solution / Monthly require payment 
+    -Deploy  

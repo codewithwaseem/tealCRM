@@ -1,0 +1,43 @@
+{% extends 'core/base.html' %}
+
+{% block title %}{{ lead.name }}{% endblock %}
+
+
+{% block content %}
+    <div class="py-6 px-6">
+    <h1 class="text-xl">{{ lead.name }}</h1>
+
+
+        <p class="font-semibold">Name</p>
+        {% if lead.description %}
+            <p class="mb-2">{{ lead.description }}</p>
+        {% endif %}
+
+        <p class="font-semibold">Priority</p>
+        <p class="mb-2">{{ lead.get_priority_display }}</p>
+
+        <p class="font-semibold">Status</p>
+        <p class="mb-2">{{ lead.get_status_display }}</p>
+
+        <p class="font-semibold">Created at</p>
+        <p class="mb-2">{{ lead.created_at }}</p>
+
+        <p class="font-semibold">Modified at</p>
+        <p class="mb-6">{{ lead.modfied_at }}</p>
+
+        <hr class="my-4">
+
+            <a href="{% url 'leads_convert' lead.id %}" class="py-4 px-6 bg-blue-500 text-white rounded-xl">Convert to Client</a>
+
+            <a href="{% url 'leads_edit' lead.id %}" class="py-4 px-6 bg-green-500 text-white rounded-xl">Edit</a>
+
+            <a href="{% url 'leads_delete' lead.id %}" class="py-4 px-6 bg-red-500 text-white rounded-xl">Delete</a>
+
+        <hr class="my-4">
+
+        <a href="{% url 'leads_list' %}" class="mt-2 py-4 px-6 text-white bg-blue-600 rounded-xl">Back to Leads</a>
+
+
+
+    </div>
+{% endblock %}
